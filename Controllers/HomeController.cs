@@ -33,6 +33,7 @@ namespace SignalRSample.Controllers
 
         public IActionResult Index()
         {
+            //hello dex
             return View();
         }
 
