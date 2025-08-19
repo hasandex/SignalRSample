@@ -39,7 +39,7 @@ namespace SignalRSample.Controllers
 
         public IActionResult Privacy()
         {
-            //leo messi ssssss
+            //leo messi ssssss sss
             return View();
         }
 
