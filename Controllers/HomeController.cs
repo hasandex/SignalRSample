@@ -39,6 +39,7 @@ namespace SignalRSample.Controllers
 
         public IActionResult Privacy()
         {
+            //messi branch
             return View();
         }
 
