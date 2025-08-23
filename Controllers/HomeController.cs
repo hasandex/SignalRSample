@@ -42,6 +42,10 @@ namespace SignalRSample.Controllers
             //leo messi ssssss sss
             return View();
         }
+        public IActionResult DoSome()
+        {
+            return View();
+        }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
