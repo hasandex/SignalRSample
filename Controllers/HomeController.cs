@@ -44,6 +44,7 @@ namespace SignalRSample.Controllers
         }
         public IActionResult DoSome()
         {
+        //test
             return View();
         }
 
